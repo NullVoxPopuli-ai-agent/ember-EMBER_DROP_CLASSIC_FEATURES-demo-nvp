@@ -1,0 +1,57 @@
+{
+  "name": "nvp-app",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Your Ember App's description here",
+  "repository": "",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "imports": {
+    "#app/*": "./app/*",
+    "#config": "./app/config.js",
+    "#components/*": "./app/components/*",
+    "#services/*": "./app/services/*",
+    "#test-helpers/*": "./tests/helpers/*",
+    "#utils/*": "./app/utils/*"
+  },
+  "exports": {
+    "./tests/*": "./tests/*",
+    "./*": "./app/*"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "dependencies": {
+    "@embroider/macros": "^1.21.4",
+    "@embroider/router": "^3.0.6",
+    "@glimmer/component": "^2.2.1",
+    "decorator-transforms": "^2.4.0",
+    "ember-source": "~7.4.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.7",
+    "@babel/plugin-transform-runtime": "^8.1.6",
+    "@babel/plugin-transform-typescript": "^8.1.7",
+    "@babel/runtime": "^8.1.7",
+    "@embroider/core": "^4.6.11",
+    "@nullvoxpopuli/ember-vite": "2.3.1",
+    "babel-plugin-debug-macros": "^2.0.1",
+    "babel-plugin-ember-template-compilation": "^4.0.2",
+    "vite": "^8.4.2"
+  },
+  "engines": {
+    "node": ">= 24"
+  },
+  "ember": {
+    "edition": "octane"
+  },
+  "pnpm": {
+    "overrides": {
+      "ember-source": "file:./ember-source.tgz"
+    }
+  }
+}
